@@ -1,0 +1,1 @@
+# Script Python para carregar dados simulados no banco

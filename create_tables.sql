@@ -1,0 +1,1 @@
+-- SQL script de criação de tabelas aqui

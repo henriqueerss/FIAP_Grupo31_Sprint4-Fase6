@@ -1,0 +1,1 @@
+# Script Python para simulação de coleta de dados
